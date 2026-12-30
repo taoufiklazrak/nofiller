@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>NoFiller</title>
+<meta name="claude:search" content="Landing page of NoFiller, a free Mac app that finds duplicate, burst and spoiled photos so you keep the best ones. Visitors try a small drawn demo, read how to install the app and follow a download button. Sunset poster with a giant vinyl record, then dark sections, in English and French.">
+<meta name="description" content="A free Mac app that finds duplicate, burst and spoiled photos. Keep the best. Kill the rest.">
+<meta property="og:title" content="NoFiller"><meta property="og:description" content="Keep the best. Kill the rest."><meta property="og:image" content="https://taoufiklazrak.github.io/nofiller/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15121c;--night:#121017;--panel:#211d2b;--soft:#bdb6ca;--pink:#ff3d77;--sun:#ffae55;--plum:#4b1fa8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:#fff;color-scheme:dark;font:500 17px/1.55 "Avenir Next",Montserrat,system-ui,sans-serif;overflow-x:clip}
+.fr,:root[data-l=fr] .en{display:none}:root[data-l=fr] .fr{display:revert}
+h1,h2,h3{font-weight:900;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.02em}h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.01em}h3{font-size:21px;line-height:1.2}
+p{margin:0;max-width:60ch}
+.in{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+.hero{position:relative;color:var(--ink);background:linear-gradient(#ff6a94,#ffae55 52%,#ffe596 84%);min-height:min(820px,100svh);overflow:hidden;padding-block:22px 250px}
+nav{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:3}
+.logo{font-weight:900;font-size:27px;letter-spacing:-.04em;display:flex;align-items:center}
+.logo i{width:.72em;height:.72em;border-radius:50%;margin:.1em .04em 0;background:radial-gradient(circle,#ffe596 0 24%,var(--pink) 26% 52%,var(--ink) 54%)}
+.langs button{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 9px;border:0;background:none;color:inherit;cursor:pointer;opacity:.75}
+.langs button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.say{position:relative;z-index:3;max-width:590px;padding-top:clamp(36px,8vh,92px);display:grid;gap:22px;justify-items:start}
+.say p{font-size:19px;max-width:40ch}
+.go{display:inline-flex;align-items:center;gap:12px;min-height:60px;padding:0 28px;border-radius:30px;background:var(--ink);color:#fff;font-weight:900;font-size:19px;text-decoration:none}
+.go svg{width:21px}.go:hover{background:#2c2540}.go[aria-disabled]{opacity:.72;cursor:default}
+.say small{font-size:15px;font-weight:600}
+:focus-visible{outline:3px solid #2f8cff;outline-offset:3px;border-radius:8px}
+.disc{position:absolute;z-index:1;width:clamp(430px,50vw,690px);aspect-ratio:1;right:max(-70px,calc(50vw - 670px));top:92px}
+.disc svg{width:100%;display:block}.turn{transform-origin:300px 300px;animation:t 14s linear infinite}@keyframes t{to{transform:rotate(1turn)}}
+.hills{position:absolute;z-index:2;left:0;bottom:-1px;width:100%;height:280px;display:block}
+section{padding-block:clamp(60px,8vw,108px)}
+.try{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.try>div:first-child{display:grid;gap:16px}.lead{color:var(--soft)}
+.pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pics button{padding:0;border:4px solid transparent;border-radius:20px;overflow:hidden;background:none;cursor:pointer;position:relative;transition:transform .35s,opacity .35s}
+.pics svg{display:block;width:100%}.pics button:hover{transform:translateY(-5px)}
+.pics .kept{border-color:var(--sun);transform:translateY(-8px)}.pics .gone{opacity:.28;transform:translateY(14px) rotate(3deg)}
+.note{min-height:56px;margin-top:20px;font-weight:600;font-size:18px}
+.finds{background:var(--plum)}
+.finds ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(24px,4vw,56px)}
+.finds li{border-top:2px solid #ffffff4d;padding-top:16px}.finds li p{color:#e3d9fa;margin-top:6px}
+.steps{list-style:none;margin:38px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.steps li{background:var(--panel);border-radius:24px;padding:20px 20px 26px;display:grid;gap:12px;align-content:start}
+.steps svg{width:100%;border-radius:14px;display:block;background:#352c4c}.steps p{color:var(--soft)}
+.steps b{color:#fff}
+.safe{background:linear-gradient(#ff8a72,#ffae55);color:var(--ink)}
+.safe .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,5vw,72px)}
+.safe ul{margin:0;padding:0;list-style:none;display:grid;gap:18px;font-size:18px}.safe li b{font-weight:900}
+footer{padding-block:clamp(56px,7vw,90px) 40px}
+footer .in{display:grid;gap:26px;justify-items:start}footer .go{background:#fff;color:var(--ink)}footer .go:hover{background:#ffe596}
+footer p{color:var(--soft);font-size:15px}
+@media(max-width:820px){.try,.safe .in,.finds ul,.steps{grid-template-columns:minmax(0,1fr)}.hero{padding-bottom:505px;min-height:0}.disc{width:min(440px,112vw);top:auto;bottom:40px;right:auto;left:50%;translate:-50%}.hills{height:170px}.say{padding-top:34px}}
+@media(prefers-reduced-motion:reduce){.turn{animation:none}html{scroll-behavior:auto}.pics button{transition:none}}
+</style></head><body>
+<header class="hero"><div class="in">
+<nav><div class="logo" role="img" aria-label="NoFiller">N<i></i>Filler</div><div class="langs"><button id="l-en">English</button><button id="l-fr">Français</button></div></nav>
+<div class="say">
+<h1 lang="en">Keep the best. Kill the rest.</h1>
+<p class="en">NoFiller goes through the photos on your Mac, finds the ones that are just taking up space, and lets you decide.</p>
+<p class="fr">NoFiller parcourt les photos de ton Mac, repère celles qui prennent de la place pour rien, et te laisse décider.</p>
+<a class="go" data-go><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v10M5 8l5 5 5-5M3 18h14"/></svg><span></span></a>
+<small><span class="en">Free test version. Mac with an Apple chip (M1 or later), macOS 15 or later.</span><span class="fr">Version de test gratuite. Mac à puce Apple (M1 ou plus récent), macOS 15 ou plus récent.</span></small>
+</div></div>
+<div class="disc" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#ff4f8b"/><stop offset=".6" stop-color="#ffae55"/><stop offset="1" stop-color="#ffe596"/></linearGradient><linearGradient id="h" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="c"><circle cx="300" cy="300" r="140"/></clipPath></defs>
+<circle cx="300" cy="300" r="296" fill="#15121c"/><g fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="1.5"><circle cx="300" cy="300" r="278"/><circle cx="300" cy="300" r="262"/><circle cx="300" cy="300" r="246"/><circle cx="300" cy="300" r="230"/><circle cx="300" cy="300" r="214"/><circle cx="300" cy="300" r="198"/><circle cx="300" cy="300" r="182"/><circle cx="300" cy="300" r="166"/></g>
+<path d="M300 300 95 88A295 295 0 0 1 190 26Z" fill="url(#h)"/><path d="M300 300 505 512A295 295 0 0 1 410 574Z" fill="url(#h)"/>
+<g class="turn"><g clip-path="url(#c)"><path fill="url(#s)" d="M150 150h300v300H150z"/><circle cx="342" cy="258" r="36" fill="#fffbe6"/><path d="M150 356q80-110 200 90H150z" fill="#8a35e8"/><path d="M200 450q130-150 260-108v108z" fill="#4b1fa8"/></g><circle cx="300" cy="300" r="140" fill="none" stroke="#fff" stroke-width="7"/><circle cx="300" cy="300" r="11" fill="#fff"/><circle cx="300" cy="300" r="5" fill="#15121c"/></g></svg></div>
+<svg class="hills" viewBox="0 0 1200 280" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130Q210 10 470 130T980 90T1200 60V280H0z" fill="#ff5f7f"/><path d="M0 200Q190 90 430 190T900 150T1200 170V280H0z" fill="#8a35e8"/><path d="M0 250Q260 160 560 235T1200 205V280H0z" fill="#121017"/></svg>
+</header>
+<main>
+<section><div class="in try"><div>
+<h2><span class="en">Three shots.<br>Which one stays?</span><span class="fr">Trois photos.<br>Laquelle reste ?</span></h2>
+<p class="lead"><span class="en">That's the whole idea. Click the best one. These are drawings, so nothing here touches your photos.</span><span class="fr">C'est toute l'idée. Clique sur la meilleure. Ce sont des dessins, rien ne touche à tes photos.</span></p></div>
+<div><div class="pics" id="pics"></div><p class="note" id="note" aria-live="polite"></p></div></div></section>
+<section class="finds"><div class="in">
+<h2><span class="en">What it finds</span><span class="fr">Ce qu'elle trouve</span></h2><ul id="finds"></ul></div></section>
+<section id="install"><div class="in">
+<h2><span class="en">Your Mac will block it once. That's expected.</span><span class="fr">Ton Mac va la bloquer une fois. C'est normal.</span></h2>
+<p class="lead" style="margin-top:14px"><span class="en">NoFiller is a test version and isn't registered with Apple. Continue only if someone you trust sent you this page.</span><span class="fr">NoFiller est une version de test, pas encore enregistrée chez Apple. Continue seulement si c'est quelqu'un de confiance qui t'a envoyé cette page.</span></p>
+<ol class="steps">
+<li><svg viewBox="0 0 320 180" aria-hidden="true"><rect x="52" y="54" width="72" height="72" rx="18" fill="#ff3d77"/><circle cx="88" cy="90" r="27" fill="#15121c"/><circle cx="88" cy="90" r="12" fill="#ffae55"/><path d="M142 90h38m-13-13 13 13-13 13" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M200 62h26l8 10h40a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8h-74a8 8 0 0 1-8-8V70a8 8 0 0 1 8-8z" fill="#2f8cff"/></svg>
+<h3><span class="en">Drag it into Applications</span><span class="fr">Glisse-la dans Applications</span></h3><p><span class="en">Open the file you downloaded, then drag NoFiller onto the folder.</span><span class="fr">Ouvre le fichier téléchargé, puis glisse NoFiller sur le dossier.</span></p></li>
+<li><svg viewBox="0 0 320 180" aria-hidden="true"><rect x="72" y="18" width="176" height="144" rx="16" fill="#f4f1f8"/><circle cx="160" cy="48" r="15" fill="#ffc857"/><path d="M160 41v8m0 5v1" stroke="#15121c" stroke-width="4" stroke-linecap="round"/><path d="M106 75h108M122 88h76" stroke="#9a92a8" stroke-width="5" stroke-linecap="round"/><rect x="88" y="102" width="144" height="22" rx="11" fill="#2f8cff"/><path d="m152 106 16 14m0-14-16 14" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="88" y="131" width="144" height="22" rx="11" fill="#d5cfde" stroke="#ff3d77" stroke-width="4"/><path d="m152 142 6 6 11-12" fill="none" stroke="#15121c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h3><span class="en">Open it, then click “Done”</span><span class="fr">Ouvre-la, puis clique sur « Terminé »</span></h3><p><span class="en"><b>Not the blue “Move to Trash” button.</b> That one throws the app away.</span><span class="fr"><b>Pas le bouton bleu « Placer dans la corbeille ».</b> Il jetterait l'app.</span></p></li>
+<li><svg viewBox="0 0 320 180" aria-hidden="true"><rect x="34" y="28" width="252" height="124" rx="14" fill="#f4f1f8"/><path d="M34 42a14 14 0 0 1 14-14h54v124H48a14 14 0 0 1-14-14z" fill="#ddd6e6"/><path d="M48 52h38M48 68h30M48 84h36M48 116h30" stroke="#9a92a8" stroke-width="5" stroke-linecap="round"/><rect x="43" y="93" width="50" height="14" rx="5" fill="#2f8cff"/><path d="M118 54h120M118 70h90" stroke="#9a92a8" stroke-width="5" stroke-linecap="round"/><rect x="182" y="108" width="88" height="26" rx="8" fill="#fff" stroke="#ff3d77" stroke-width="4"/><path d="M198 121h56" stroke="#15121c" stroke-width="5" stroke-linecap="round"/></svg>
+<h3><span class="en">Click “Open Anyway”</span><span class="fr">Clique sur « Ouvrir quand même »</span></h3><p><span class="en">It's in System Settings, Privacy &amp; Security, all the way down. Then allow access to your photos.</span><span class="fr">C'est dans Réglages Système, Confidentialité et sécurité, tout en bas. Autorise ensuite l'accès à tes photos.</span></p></li></ol></div></section>
+<section class="safe"><div class="in"><h2><span class="en">Before you delete anything</span><span class="fr">Avant de supprimer quoi que ce soit</span></h2>
+<ul><li><span class="en"><b>iCloud Photos deletes everywhere.</b> If it's on, a photo you remove on your Mac also leaves your iPhone and iPad.</span><span class="fr"><b>Photos iCloud supprime partout.</b> Si c'est activé, une photo enlevée sur ton Mac part aussi de ton iPhone et de ton iPad.</span></li>
+<li><span class="en"><b>Back up first, start small.</b> This is a test version: try it on a few photos and look closely.</span><span class="fr"><b>Fais une sauvegarde, commence petit.</b> C'est une version de test : essaie sur quelques photos et regarde bien.</span></li>
+<li><span class="en"><b>You have about 30 days.</b> Deleted photos wait in “Recently Deleted” in the Photos app.</span><span class="fr"><b>Tu as environ 30 jours.</b> Les photos supprimées attendent dans « Supprimés récemment », dans l'app Photos.</span></li>
+<li><span class="en"><b>Your photos stay yours.</b> The sorting runs on your Mac. NoFiller sends them to no one.</span><span class="fr"><b>Tes photos restent à toi.</b> Le tri se fait sur ton Mac. NoFiller ne les envoie à personne.</span></li></ul></div></section>
+</main>
+<footer><div class="in"><h2><span class="en">Ready to clear some space?</span><span class="fr">On fait de la place ?</span></h2>
+<a class="go" data-go><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v10M5 8l5 5 5-5M3 18h14"/></svg><span></span></a>
+<p><span class="en">Reading this on your phone? Open the page on your Mac to install the app.</span><span class="fr">Tu lis ça sur ton téléphone ? Ouvre la page sur ton Mac pour installer l'app.</span></p></div></footer>
+<script>
+{
+// The download link lives here and nowhere else.
+const LINK = "https://github.com/taoufiklazrak/nofiller/releases/latest/download/NoFiller.dmg";
+const $ = q => document.querySelector(q), all = q => document.querySelectorAll(q);
+let fr = false, pick = -1;
+const face = (n, skin) => `<svg viewBox="0 0 200 240" aria-hidden="true"><defs><filter id="b${n}" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="${n == 2 ? '11 3' : 0.01}"/></filter></defs><path fill="#5cc9ea" d="M0 0h200v240H0z"/><circle cx="166" cy="38" r="24" fill="#ffe596"/><g ${n == 2 ? 'filter="url(#b2)"' : ''}><path d="M46 116C38 34 162 34 154 116v52H46z" fill="#3a1d2c"/><path d="M20 240c4-52 38-66 80-66s76 14 80 66z" fill="#ff3d77"/><path d="M84 150h32v28q-16 14-32 0z" fill="#e79a72"/><ellipse cx="100" cy="116" rx="42" ry="48" fill="#ffbf96"/><path d="M57 108C62 66 88 84 118 70c18 6 24 20 25 38 8-60-24-66-43-66s-52 6-43 66z" fill="#3a1d2c"/>${n == 0 ? '<path d="M74 114q8 7 16 0M110 114q8 7 16 0" stroke="#3a1d2c" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M90 140h20" stroke="#a83b4b" stroke-width="4" stroke-linecap="round"/>' : '<circle cx="82" cy="112" r="5" fill="#3a1d2c"/><circle cx="118" cy="112" r="5" fill="#3a1d2c"/><path d="M80 130q20 28 40 0z" fill="#fff" stroke="#a83b4b" stroke-width="3" stroke-linejoin="round"/>'}</g></svg>`;
+const names = [["Eyes closed","Yeux fermés"],["Big smile","Grand sourire"],["Blurry","Floue"]];
+const says = [["Eyes closed? Your call. NoFiller suggests, you choose.","Les yeux fermés ? C'est toi qui vois. NoFiller conseille, tu choisis."],["Nice. That's the one NoFiller would star too.","Bien vu. NoFiller aurait mis l'étoile sur la même."],["Blurry can be art. NoFiller would suggest the smile.","Le flou, c'est un style. NoFiller aurait conseillé le sourire."]];
+const finds = [["Duplicates","Les doublons","The same photo, saved twice or more.","La même photo, enregistrée plusieurs fois."],["Bursts","Les rafales","Ten shots of one moment, with a star on the best.","Dix photos du même moment, avec une étoile sur la meilleure."],["Blurry and spoiled","Les photos ratées","Out of focus, hazy, or taken inside a pocket.","Floues, voilées ou prises dans une poche."],["Papers and screenshots","Papiers et captures","Receipts, notes and codes you no longer need.","Tickets, notes et codes dont tu n'as plus besoin."],["Extra videos","Les vidéos en trop","The same scene filmed again, or a clip that's all black.","La même scène refilmée, ou un clip tout noir."],["The one you're after","Celle que tu cherches","Type “beach” or “dog” to find a photo.","Tape « plage » ou « chien » pour retrouver une photo."]];
+const say = () => { $('#note').textContent = pick < 0 ? (fr ? "À toi : choisis celle que tu gardes." : "Your turn: pick the one you'd keep.") : says[pick][+fr]; [...$('#pics').children].forEach((b, i) => { b.className = pick < 0 ? '' : i == pick ? 'kept' : 'gone'; b.setAttribute('aria-pressed', i == pick); b.setAttribute('aria-label', names[i][+fr]); }); };
+const draw = () => {
+  document.documentElement.dataset.l = fr ? 'fr' : 'en'; document.documentElement.lang = fr ? 'fr' : 'en';
+  $('#l-en').setAttribute('aria-pressed', !fr); $('#l-fr').setAttribute('aria-pressed', fr);
+  $('#finds').innerHTML = finds.map(f => `<li><h3>${f[+fr]}</h3><p>${f[2 + +fr]}</p></li>`).join('');
+  all('[data-go]').forEach(a => { a.lastElementChild.textContent = LINK ? (fr ? 'Télécharger pour Mac' : 'Download for Mac') : (fr ? 'Bientôt disponible' : 'Available soon'); if (LINK) { a.href = LINK; a.target = '_blank'; a.rel = 'noopener'; } else a.setAttribute('aria-disabled', 'true'); });
+  say();
+};
+$('#pics').innerHTML = [0, 1, 2].map(n => `<button id="pic-${n}">${face(n)}</button>`).join('');
+[...$('#pics').children].forEach((b, i) => b.onclick = () => { pick = pick == i ? -1 : i; say(); });
+const speak = v => { fr = v; try { localStorage.lang = v ? 'fr' : 'en'; } catch {} draw(); };
+$('#l-en').onclick = () => speak(false); $('#l-fr').onclick = () => speak(true);
+try { fr = (localStorage.lang || navigator.language || 'en').startsWith('fr'); } catch { fr = /^fr/.test(navigator.language); }
+draw();
+}
+</script></body></html>
